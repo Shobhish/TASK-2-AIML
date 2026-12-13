@@ -106,21 +106,12 @@ Target variable:
 ## Project structure
 
 ```text
-task2-eda/
+task2-/
 ├── Titanic.ipynb
 ├── Titanic-Dataset.csv
 ├── requirements.txt
 ├── README.md
-└── outputs/
-    ├── histograms.png
-    ├── boxplots.png
-    ├── boxplots_by_survival.png
-    ├── correlation_heatmap.png
-    ├── pairplot.png
-    ├── survival_by_sex.png
-    ├── survival_by_class.png
-    ├── survival_by_family_size.png
-    └── fare_outliers.csv
+
 ```
 
 ## How to run
